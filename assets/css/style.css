@@ -547,7 +547,7 @@ a { color: inherit; }
 .page-hero.hero-photo .wrap { padding-top: 84px; padding-bottom: 64px; }
 .hero-stallning { --hero-img: url("../img/heros/stallning.jpg"); --hero-pos: center 60%; }
 .hero-spelarna  { --hero-img: url("../img/heros/spelarna.jpg");  --hero-pos: 70% 40%; --hero-img-m: url("../img/heros/spelarna-m.jpg"); --hero-pos-m: center 62%; }
-.hero-statistik { --hero-img: url("../img/heros/statistik.jpg"); --hero-pos: center 45%; }
+.hero-statistik { --hero-img: url("../img/heros/statistik.jpg"); --hero-pos: 8% 45%; --hero-img-m: url("../img/heros/statistik-m.jpg"); --hero-pos-m: center 40%; }
 .hero-mastare   { --hero-img: url("../img/heros/mastare.jpg");   --hero-pos: 55% 30%; }
 .hero-galleri   { --hero-img: url("../img/heros/galleri.jpg");   --hero-pos: 75% 30%; }
 @media (max-width: 760px) {
