@@ -600,3 +600,5 @@ a { color: inherit; }
   .page-hero.hero-photo .wrap { margin-top: -128px; }
   .page-hero.hero-photo h1 { text-shadow: 0 2px 16px rgba(0,0,0,.45); white-space: nowrap; font-size: min(12.5vw, 3.6rem); }
 }
+/* Mobil: mästarbilden kvadratisk och förankrad upptill så att ansiktena syns */
+@media (max-width: 760px) { .champ-feature img { aspect-ratio: 1 / 1; object-position: center 6% !important; } }
