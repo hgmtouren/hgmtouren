@@ -279,8 +279,8 @@
     const nth = H.champions.filter(x => x.player === c.player && x.year <= c.year).length;
     return `<article class="hof ${i === 0 ? "hof-current" : ""}" data-profile="${p.id}" tabindex="0" role="button" aria-label="${esc(p.nick)}, mästare ${c.year}">
       <div class="hof-img"><img src="${ROOT}assets/img/${c.photo || ""}" alt="Prisutdelning ${c.year}" loading="lazy" onerror="this.src='${img(p)}'"></div>
-      ${i === 0 ? `<span class="hof-pill">👑 Regerande mästare</span>` : ""}
       <div class="hof-body">
+        ${i === 0 ? `<span class="hof-pill">👑 Regerande mästare</span>` : ""}
         ${c.photoBadge ? "" : `<span class="hof-year">${c.year}</span>`}
         <h3>${esc(p.nick)}</h3>
         <small>${esc(p.name)}</small>

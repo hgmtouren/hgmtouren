@@ -602,3 +602,5 @@ a { color: inherit; }
 }
 /* Mobil: mästarbilden kvadratisk och förankrad upptill så att ansiktena syns */
 @media (max-width: 760px) { .champ-feature img { aspect-ratio: 1 / 1; object-position: center 6% !important; } }
+/* "Regerande mästare" flyttad från bildens överkant till textytan */
+.hof-pill { top: auto; right: auto; position: static; display: inline-block; width: max-content; margin-bottom: 6px; box-shadow: none; }
