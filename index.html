@@ -398,6 +398,7 @@
     <li><a href="#lagen">Lagen</a></li>
     <li><a href="#mastare">Mästare</a></li>
     <li><a href="#historik">Historik</a></li>
+    <li><a href="#galleri">Galleri</a></li>
   </ul>
   <button class="nav-hamburger" id="hamburger" aria-label="Meny">
     <span></span><span></span><span></span>
@@ -412,6 +413,7 @@
   <a href="#lagen">Lagen</a>
   <a href="#mastare">Mästare</a>
   <a href="#historik">Historik</a>
+  <a href="#galleri">Galleri</a>
 </div>
 
 <!-- HERO -->
@@ -609,6 +611,157 @@
   </div>
 </section>
 
+<!-- BILDGALLERI -->
+<section id="galleri" style="background:var(--dark);padding:100px 0;">
+  <div style="max-width:1200px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px));">
+    <div class="section-header">
+      <span class="section-eyebrow">HGM Touren 2026</span>
+      <h2 class="section-title" style="color:var(--cream)">Bildgalleri</h2>
+      <p class="section-desc" style="color:rgba(245,242,236,0.5);">Foton och resultat från säsongen.</p>
+    </div>
+
+    <!-- Filter-knappar -->
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px;">
+      <button class="gallery-filter active" data-filter="all">Allt</button>
+      <button class="gallery-filter" data-filter="foto">Foton</button>
+      <button class="gallery-filter" data-filter="matchspel">Matchspel</button>
+      <button class="gallery-filter" data-filter="poang">Poäng & Statistik</button>
+    </div>
+
+    <!-- Grid -->
+    <div id="gallery-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px;">
+
+      <div class="gallery-item foto" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/omgang_foto1.jpg" alt="HGM Touren 2026 – omgångsdag" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Omgångsdag 2026</div>
+      </div>
+
+      <div class="gallery-item foto" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/omgang_foto2.jpg" alt="HGM Touren 2026 – omgångsdag" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Omgångsdag 2026</div>
+      </div>
+
+      <div class="gallery-item matchspel" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/matchspel_omg1.jpg" alt="Matchspel omgång 1" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Matchspel · Omgång 1</div>
+      </div>
+
+      <div class="gallery-item matchspel" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/matchspel_omg4.jpg" alt="Matchspel omgång 4" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Matchspel · Omgång 4</div>
+      </div>
+
+      <div class="gallery-item matchspel" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/matchspel_omg6.png" alt="Matchspel omgång 6" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Matchspel · Omgång 6</div>
+      </div>
+
+      <div class="gallery-item matchspel" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/matchspel_omg7.jpg" alt="Matchspel omgång 7" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Matchspel · Omgång 7</div>
+      </div>
+
+      <div class="gallery-item matchspel" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/matchspel_total.jpg" alt="Individuell matchspel totalt" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Individuell Matchspel · Total</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/poang_omg2.jpg" alt="Poängställning omgång 2" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Poängställning · Omgång 2</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/poang_omg5.jpg" alt="Poängställning omgång 5" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Poängställning · Omgång 5</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/poang_omg6.jpg" alt="Poängställning omgång 6" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Poängställning · Omgång 6</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/puttare_omg2.jpg" alt="Bästa puttare omgång 2" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Bästa Puttare · Omgång 2</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/puttare_omg5.jpg" alt="Bästa puttare omgång 5" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Bästa Puttare · Omgång 5</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/puttare_omg6.jpg" alt="Bästa puttare omgång 6" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Bästa Puttare · Omgång 6</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/puttare_2026.jpg" alt="Bästa puttare 2026" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Bästa Puttare · 2026</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/lilla_rundan_omg2.jpg" alt="Lilla rundan omgång 2" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Lilla Rundan · Omgång 2</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/lilla_rundan_omg5.jpg" alt="Lilla rundan omgång 5" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Lilla Rundan · Omgång 5</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/lilla_rundan_omg6.jpg" alt="Lilla rundan omgång 6" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Lilla Rundan · Omgång 6</div>
+      </div>
+
+      <div class="gallery-item poang" style="aspect-ratio:4/3;overflow:hidden;cursor:pointer;" onclick="openLightbox(this)">
+        <img src="/bilder/narmast_hal_omg5.jpg" alt="Närmast hålet omgång 5" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;display:block;">
+        <div class="gallery-caption">Närmast Hålet · Omgång 5</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" style="display:none;position:fixed;inset:0;z-index:999;background:rgba(0,0,0,0.92);align-items:center;justify-content:center;padding:24px;" onclick="closeLightbox()">
+  <img id="lightbox-img" src="" alt="" style="max-width:90vw;max-height:90vh;object-fit:contain;box-shadow:0 0 60px rgba(0,0,0,0.5);">
+  <button onclick="closeLightbox()" style="position:absolute;top:20px;right:28px;background:none;border:none;color:rgba(255,255,255,0.6);font-size:2rem;cursor:pointer;line-height:1;">✕</button>
+</div>
+
+<style>
+  .gallery-filter {
+    background: none;
+    border: 1px solid rgba(255,255,255,0.15);
+    color: rgba(245,242,236,0.5);
+    padding: 8px 20px;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .gallery-filter:hover { border-color: var(--gold); color: var(--gold); }
+  .gallery-filter.active { background: var(--gold); color: var(--dark); border-color: var(--gold); }
+
+  .gallery-item { position: relative; }
+  .gallery-item img:hover { transform: scale(1.04); }
+  .gallery-caption {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(to top, rgba(26,26,24,0.85), transparent);
+    padding: 24px 12px 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(245,242,236,0.7);
+  }
+  .gallery-item.hidden { display: none; }
+</style>
+
 <!-- FOOTER -->
 <footer>
   <div class="footer-inner">
@@ -695,6 +848,33 @@
   }, { threshold: 0.1 });
 
   document.querySelectorAll('.standings-card, section[id="historik"]').forEach(el => io.observe(el));
+
+  // Gallery filter
+  document.querySelectorAll('.gallery-filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.gallery-filter').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('.gallery-item').forEach(item => {
+        item.classList.toggle('hidden', filter !== 'all' && !item.classList.contains(filter));
+      });
+    });
+  });
+
+  // Lightbox
+  function openLightbox(el) {
+    const img = el.querySelector('img');
+    document.getElementById('lightbox-img').src = img.src;
+    document.getElementById('lightbox-img').alt = img.alt;
+    const lb = document.getElementById('lightbox');
+    lb.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').style.display = 'none';
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
 </script>
 
 </body>
