@@ -231,6 +231,38 @@ window.HGM = {
       side: {"lilla": {"eb": 93, "frallan": 97, "idioten": 98, "kaka": 91, "lillegubben": 94, "lufsen": 104, "mike": 81, "elof": 84, "ossa": 100, "sillen": 29, "27an": 75, "spikrak": 77, "svagern": 52, "tamo": 69, "oversten": 108}, "putt": {"eb": 283, "frallan": 309, "idioten": 290, "kaka": 286, "lillegubben": 294, "lufsen": 300, "mike": 292, "elof": 315, "ossa": 278, "sillen": 365, "27an": 327, "spikrak": 294, "svagern": 365, "tamo": 304, "oversten": 279}, "nh": {"eb": 13, "frallan": 14, "idioten": 12, "kaka": 9, "lillegubben": 14, "lufsen": 10, "mike": 11, "elof": 6, "ossa": 14, "sillen": 1, "27an": 12, "spikrak": 15, "svagern": 1, "tamo": 5, "oversten": 8}, "ld": {"lufsen": 5, "mike": 4, "ossa": 5, "27an": 2, "spikrak": 1, "tamo": 1}},
       sideInfo: { lilla: "Poäng, alla 9 omgångar", putt: "Puttar, alla 9 omgångar · lägst vinner", nh: ["Greenträffar", "Antal, alla 9 omgångar"], ld: "Antal vinster, alla 9 omgångar" },
       roundWinners: [["svagern"], ["frallan"], ["kaka"], ["kaka", "tamo"], ["eb"], ["27an"], ["lillegubben", "lufsen"], ["idioten"], ["eb"]]
+    },
+    2022: {
+      status: "klar",
+      /* 2022: lägst placeringssumma över alla 8 omgångar vann */
+      scoring: "plac", scoringNote: "Lägst placeringssumma över alla 8 omgångar vinner.",
+      grundWinner: "oversten",
+      teams: {
+        GAY:   { name: "GAY",   nick: "GAY",   color: "g", members: ["oversten", "idioten", "lufsen", "eb"] },
+        MONGO: { name: "MONGO", nick: "MONGO", color: "b", members: ["elof", "spikrak", "ossa", "kaka", "sillen"] },
+        HETRO: { name: "HETRO", nick: "HETRO", color: "h", members: ["lillegubben", "frallan", "svagern", "27an"] }
+      },
+      teamResult: { grund: { GAY: 388.5, MONGO: 373.0, HETRO: 353.8 }, winner: "GAY",
+        text: "Tre lag 2022. GAY vann lagtävlingen i grundspelet." },
+      points: {"eb": 44, "frallan": 57, "idioten": 46, "kaka": 43, "lillegubben": 51, "lufsen": 58, "elof": 59, "ossa": 53, "sillen": 98, "27an": 68, "spikrak": 51, "svagern": 80, "oversten": 27},
+      rounds: {
+        "eb": [[73,35,14,31,5],[76,32,13,31,3],[77,31,7,31,6],[80,28,10,31,6],null,[76,32,11,31,2],[80,29,11,32,6],[71,37,11,31,3]],
+        "frallan": [[71,38,15,31,2],[78,31,11,35,6],[76,32,11,33,4],[71,37,11,33,2],[79,29,10,36,4],null,null,null],
+        "idioten": [[78,30,12,34,6],[79,30,10,32,7],[79,30,10,31,7],[68,40,12,27,1],[71,35,11,29,1],[77,31,10,30,4],null,[74,34,12,30,7]],
+        "kaka": [[72,36,14,36,3],[75,33,10,31,2],null,[85,27,11,40,10],[77,30,10,32,3],[79,29,7,31,7],[71,37,15,32,1],[72,36,12,31,4]],
+        "lillegubben": [[78,30,12,34,6],[83,27,10,32,11],[75,35,11,33,2],[74,34,14,28,4],[80,28,6,31,7],null,[71,37,12,34,1],[74,34,12,32,7]],
+        "lufsen": [[81,27,9,35,11],[82,29,9,40,10],[76,32,11,32,4],[83,25,12,35,9],[74,33,14,35,2],[77,31,11,35,4],null,[73,35,11,30,5]],
+        "elof": [[79,32,14,32,9],[76,32,8,30,3],[75,34,11,34,3],[80,28,7,26,6],[81,27,9,34,8],[94,22,2,48,9],null,null],
+        "ossa": [[81,28,8,35,11],[76,32,9,32,3],[71,37,9,29,1],[81,29,7,27,8],[78,29,7,33,4],[83,26,10,31,8],null,[73,35,13,35,5]],
+        "sillen": [[80,29,10,34,10],[85,25,8,35,13],[87,22,8,29,11],[88,25,11,33,12],null,null,null,null],
+        "27an": [[78,30,11,37,6],[81,28,8,28,9],null,null,null,[75,33,10,27,1],[74,34,14,30,4],[78,30,11,35,9]],
+        "spikrak": [[67,41,15,30,1],[79,29,10,34,7],[81,29,9,33,8],[73,35,12,32,3],null,null,[74,34,10,31,4],[69,39,11,27,2]],
+        "svagern": [[84,25,8,36,13],[83,31,11,39,11],[87,24,6,35,10],[87,22,6,42,11],[87,24,8,45,9],[78,32,15,40,6],[85,27,14,37,7],null],
+        "oversten": [[72,38,10,32,3],[74,34,10,33,1],[79,29,9,33,8],[79,30,12,30,5],[78,29,8,34,4],[76,33,9,28,2],[72,36,15,32,3],[68,41,14,28,1]]
+      },
+      side: {"lilla": {"eb": 119, "frallan": 98, "idioten": 109, "kaka": 115, "lillegubben": 110, "lufsen": 113, "elof": 62, "ossa": 97, "sillen": 50, "27an": 57, "spikrak": 100, "svagern": 96, "oversten": 117}, "putt": {"eb": 360, "frallan": 401, "idioten": 356, "kaka": 380, "lillegubben": 367, "lufsen": 384, "elof": 417, "ossa": 361, "sillen": 444, "27an": 425, "spikrak": 380, "svagern": 431, "oversten": 350}, "nh": {"eb": 19, "frallan": 5, "idioten": 18, "kaka": 11, "lillegubben": 12, "lufsen": 14, "elof": 5, "ossa": 17, "sillen": 3, "27an": 13, "spikrak": 25, "svagern": 5, "oversten": 9}, "ld": {"frallan": 3, "idioten": 2, "kaka": 3, "ossa": 6, "sillen": 1, "27an": 2, "spikrak": 4}},
+      sideInfo: { lilla: "Poäng, 8 omgångar + 3 finalrundor", putt: "Puttar, 8 omgångar + 3 finalrundor · lägst vinner", nh: ["Greenträffar", "Antal, inkl. finalrundor"], ld: "Antal vinster, inkl. finalrundor" },
+      roundWinners: [["spikrak"], ["oversten"], ["ossa"], ["idioten"], ["idioten"], ["27an"], ["kaka", "lillegubben"], ["oversten"]]
     }
   },
 
