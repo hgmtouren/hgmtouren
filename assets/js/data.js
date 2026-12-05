@@ -195,6 +195,42 @@ window.HGM = {
       side: {"lilla": {"spikrak": 89, "idioten": 94, "kaka": 83, "27an": 70, "svagern": 48, "oversten": 82, "mike": 80, "eb": 73, "ossa": 71, "elof": 87, "frallan": 68, "tamo": 43, "lufsen": 80, "sillen": 63, "lillegubben": 71}, "putt": {"spikrak": 258, "idioten": 243, "kaka": 272, "27an": 271, "svagern": 324, "oversten": 264, "mike": 256, "eb": 274, "ossa": 268, "elof": 258, "frallan": 280, "tamo": 290, "lufsen": 261, "sillen": 268, "lillegubben": 273}, "nh": {"spikrak": 14, "idioten": 15, "kaka": 8, "27an": 9, "svagern": 3, "oversten": 10, "mike": 6, "eb": 10, "ossa": 5, "elof": 4, "frallan": 8, "tamo": 4, "lufsen": 5, "sillen": 5, "lillegubben": 6}, "ld": {"idioten": 1, "kaka": 1, "27an": 6, "oversten": 1, "mike": 1, "eb": 1, "ossa": 2, "frallan": 1, "lufsen": 1}},
       sideInfo: { lilla: "Poäng, alla 8 omgångar", putt: "Puttar, alla 8 omgångar · lägst vinner", nh: ["Greenträffar", "Antal, alla 8 omgångar"], ld: "Antal vinster, alla 8 omgångar" },
       roundWinners: [["ossa"], ["svagern", "oversten"], ["idioten"], ["mike"], ["spikrak"], ["kaka"], ["spikrak"], ["27an"]]
+    },
+    2023: {
+      status: "klar",
+      /* 2023: nio omgångar, lägst placeringssumma på de bästa 7 vann */
+      scoring: "plac", roundCount: 9, scoringNote: "Lägst placeringssumma på de bästa 7 av 9 omgångar vinner.",
+      grundWinner: "oversten",
+      teams: {
+        MONGO: { name: "MONGO", nick: "MONGO", color: "b", members: ["kaka", "frallan", "oversten", "ossa", "mike"] },
+        HETRO: { name: "HETRO", nick: "HETRO", color: "h", members: ["eb", "idioten", "27an", "elof", "tamo"] },
+        GAY:   { name: "GAY",   nick: "GAY",   color: "g", members: ["spikrak", "lufsen", "lillegubben", "svagern", "sillen"] }
+      },
+      teamResult: { grund: { MONGO: 309.3, HETRO: 293.0, GAY: 284.7 }, winner: "MONGO",
+        text: "Tre lag 2023. MONGO vann lagtävlingen i grundspelet." },
+      /* points = placeringssumma bästa 7 av 9 (lägst vinner); placAll = alla 9 */
+      points: {"eb": 29, "frallan": 29, "idioten": 41, "kaka": 39, "lillegubben": 36, "lufsen": 30, "mike": 46, "elof": 51, "ossa": 36, "sillen": 96, "27an": 55, "spikrak": 49, "svagern": 69, "tamo": 62, "oversten": 24},
+      placAll: {"eb": 56, "frallan": 53, "idioten": 67, "kaka": 58, "lillegubben": 61, "lufsen": 56, "mike": 70, "elof": 79, "ossa": 58, "sillen": 126, "27an": 85, "spikrak": 79, "svagern": 99, "tamo": 92, "oversten": 39},
+      rounds: {
+        "eb": [[80,29,10,32,12],[76,32,10,33,5],[73,35,10,28,2],[79,29,10,33,12],[70,38,12,30,1],null,[74,34,14,27,3],[73,35,11,32,5],[67,41,14,29,1]],
+        "frallan": [null,[71,37,14,35,1],[80,29,10,35,9],[73,33,11,35,6],[75,34,12,33,6],[73,35,9,34,4],[79,29,7,29,7],[69,39,13,37,3],[69,39,17,30,2]],
+        "idioten": [[79,29,13,33,11],[81,29,10,36,11],[76,34,14,25,6],null,[73,35,12,28,3],[77,31,9,30,7],[79,30,11,36,7],[67,41,15,31,1],[73,36,13,29,6]],
+        "kaka": [[77,32,11,31,8],[78,30,7,35,8],[70,39,13,32,1],[69,37,12,26,1],[75,33,11,32,6],[78,30,11,29,8],[83,25,8,35,9],[74,34,11,33,7],[79,29,7,33,10]],
+        "lillegubben": [[73,35,11,31,5],[78,30,9,32,8],null,[77,29,9,28,10],[72,36,12,31,2],[72,36,13,31,2],[72,36,14,29,1],[76,32,9,34,10],[77,31,14,32,8]],
+        "lufsen": [[70,38,14,32,2],[78,31,12,34,8],null,[74,33,12,32,9],[84,26,7,31,11],[74,34,12,31,6],[72,36,14,29,1],[68,40,15,32,2],[69,39,15,33,2]],
+        "mike": [[74,34,13,30,7],[77,31,8,32,7],[80,29,8,34,9],[73,33,8,32,6],[74,34,12,28,4],[79,30,7,33,9],[78,30,10,33,6],null,[74,36,14,28,7]],
+        "elof": [[73,35,13,30,5],[74,34,13,34,2],[73,36,11,30,2],[79,28,6,32,12],[104,17,6,48,12],null,[86,23,7,35,10],[75,34,14,30,8],[85,29,12,37,13]],
+        "ossa": [[78,30,9,34,10],[76,32,13,29,5],[78,31,10,31,7],[73,33,11,32,6],[78,31,11,31,9],[72,36,12,29,2],[74,35,10,32,3],[78,32,12,32,12],[71,37,12,28,4]],
+        "sillen": [[77,31,10,32,8],null,[84,25,8,29,13],null,null,null,null,null,null],
+        "27an": [[84,24,11,36,13],null,[80,28,10,31,9],[71,35,11,33,4],null,[68,40,15,27,1],null,[73,35,10,30,5],[77,31,13,31,8]],
+        "spikrak": [[71,37,13,29,4],null,[74,34,11,31,4],[77,31,10,28,10],[77,31,10,29,8],[80,28,9,32,10],null,[75,33,9,33,8],[71,36,11,26,5]],
+        "svagern": [[68,40,15,30,1],[82,28,9,40,12],[79,31,9,41,8],[70,37,11,37,3],null,null,null,null,null],
+        "tamo": [null,[74,34,14,34,2],[83,29,10,29,12],[69,37,13,29,1],[78,30,11,31,9],null,null,[77,32,6,28,11],[83,25,7,32,12]],
+        "oversten": [[70,38,11,30,2],[75,33,12,33,4],[74,35,9,33,4],[72,34,14,32,5],[74,34,12,27,4],[73,35,12,32,4],[74,34,11,30,3],[69,39,14,31,3],[79,29,13,31,10]]
+      },
+      side: {"lilla": {"eb": 93, "frallan": 97, "idioten": 98, "kaka": 91, "lillegubben": 94, "lufsen": 104, "mike": 81, "elof": 84, "ossa": 100, "sillen": 29, "27an": 75, "spikrak": 77, "svagern": 52, "tamo": 69, "oversten": 108}, "putt": {"eb": 283, "frallan": 309, "idioten": 290, "kaka": 286, "lillegubben": 294, "lufsen": 300, "mike": 292, "elof": 315, "ossa": 278, "sillen": 365, "27an": 327, "spikrak": 294, "svagern": 365, "tamo": 304, "oversten": 279}, "nh": {"eb": 13, "frallan": 14, "idioten": 12, "kaka": 9, "lillegubben": 14, "lufsen": 10, "mike": 11, "elof": 6, "ossa": 14, "sillen": 1, "27an": 12, "spikrak": 15, "svagern": 1, "tamo": 5, "oversten": 8}, "ld": {"lufsen": 5, "mike": 4, "ossa": 5, "27an": 2, "spikrak": 1, "tamo": 1}},
+      sideInfo: { lilla: "Poäng, alla 9 omgångar", putt: "Puttar, alla 9 omgångar · lägst vinner", nh: ["Greenträffar", "Antal, alla 9 omgångar"], ld: "Antal vinster, alla 9 omgångar" },
+      roundWinners: [["svagern"], ["frallan"], ["kaka"], ["kaka", "tamo"], ["eb"], ["27an"], ["lillegubben", "lufsen"], ["idioten"], ["eb"]]
     }
   },
 
@@ -304,5 +340,6 @@ HGM.ranked = y => {
 HGM.rank = (y, id) => { const r = HGM.ranked(y), me = r.find(p => p.id === id); if (!me || !me.points) return null;
   return 1 + r.filter(p => p.points && (HGM.isPlac(y) ? p.points < me.points : p.points > me.points)).length; };
 /* Enhet för grundspelets resultat */
+HGM.rounds = y => HGM.S(y).roundCount || 8;
 HGM.unit = y => HGM.isPlac(y) ? { short: "plac.", long: "i placeringssumma", label: "Placeringssumma", note: "Lägst placeringssumma vinner" } : { short: "p", long: "poäng", label: "Poäng", note: "Flest poäng vinner" };
 HGM.teamTotal = (y, t) => HGM.ranked(y).filter(p => p.team === t).reduce((s, p) => s + p.points, 0);

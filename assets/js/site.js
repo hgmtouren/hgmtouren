@@ -255,8 +255,8 @@
       toplist("Bästa puttaren", si.putt || "Puttar, bästa 6 av 8 · lägst vinner", side.putt, v => v, true) +
       toplist(nhT[0], nhT[1], side.nh, v => v + " st") +
       toplist("Längsta drive", si.ld || "Antal vinster, alla 8 omgångar", side.ld, v => v + " st"));
-    fill("[data-scoring-note]", esc(H.unit(Y).note) + (H.isPlac(Y) ? ". Varje omgångs placering räknas ihop." : ". Placeringspoäng varje omgång, 250 till 1:an."));
-    fill("[data-round-winners]", Array.from({ length: 8 }, (_, i) => {
+    fill("[data-scoring-note]", esc(H.S(Y).scoringNote || (H.unit(Y).note + (H.isPlac(Y) ? ". Varje omgångs placering räknas ihop." : ". Placeringspoäng varje omgång, 250 till 1:an."))));
+    fill("[data-round-winners]", Array.from({ length: H.rounds(Y) }, (_, i) => {
       const w = (S.roundWinners || [])[i];
       const info = (S.roundInfo || [])[i];
       const has = w && w.length;
@@ -331,7 +331,7 @@
     wrap.className = "profile-bg";
     wrap.innerHTML = `<div class="profile" role="dialog" aria-modal="true" aria-label="Omgång ${i + 1}">
       <div class="profile-head round-head"><div>
-        <small>Säsong ${Y} · Omgång ${i + 1} av 8</small>
+        <small>Säsong ${Y} · Omgång ${i + 1} av ${H.rounds(Y)}</small>
         <h3>${info ? esc(info.course) : "Omgång " + (i + 1)}</h3>
         <small>${info ? esc(info.date + " " + Y) + (info.note ? " · " + esc(info.note) : "") : "Bana och datum är inte registrerade för den här säsongen."}</small></div>
         <button class="profile-close" aria-label="Stäng">✕</button></div>
@@ -415,7 +415,7 @@
           <div class="p-kpi"><b>${me && me.points ? fmtNum(me.points) : "–"}</b><span>${H.unit(Y).label} grundspelet ${Y}${pos ? ` · plats ${pos}` : ""}</span></div>
           <div class="p-kpi"><b>${fp ? fp.pos + ":a" : "–"}</b><span>Slutspelet ${Y}${fp ? " · " + esc(fp.text) : ""}</span></div>
           <div class="p-kpi"><b>${best}</b><span>Bästa netto grundspelet ${Y}</span></div>
-          <div class="p-kpi"><b>${wins} · ${played.length}/8</b><span>Delsegrar · spelade omgångar ${Y}</span></div>
+          <div class="p-kpi"><b>${wins} · ${played.length}/${H.rounds(Y)}</b><span>Delsegrar · spelade omgångar ${Y}</span></div>
         </div>
         ${badges.length ? `<div class="p-badges">${badges.map(b => `<span class="badge">${esc(b)}</span>`).join("")}</div>` : ""}
         ${R.length ? `<div class="p-section"><h4>Säsongen ${Y} runda för runda</h4><div class="p-table-wrap"><table class="p-table">
