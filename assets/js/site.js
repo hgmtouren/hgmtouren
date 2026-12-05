@@ -160,7 +160,7 @@
   }
 
   /* ── Topplistor ── */
-  function toplist(title, sub, obj, fmt, asc, limit = 8) {
+  function toplist(title, sub, obj, fmt, asc, limit = Infinity) {
     const rows = Object.entries(obj || {}).filter(([id]) => H.byId(id)).sort((a, b) => asc ? a[1] - b[1] : b[1] - a[1]);
     if (!rows.length) return `<div class="card toplist"><h3>${title}</h3><small>${sub}</small><p class="empty">Inga resultat än.</p></div>`;
     let n = 0, prev = null;
@@ -239,7 +239,7 @@
       <div class="kpi"><b>${esc(H.byId(H.champions[0].player).nick)}</b><span>Regerande mästare</span></div>`);
 
     const emptyStand = `<div class="empty-state"><b>Säsongen ${Y} har inte startat.</b><span>Ställningen fylls på när de första resultaten rapporteras.</span></div>`;
-    fill("[data-standings-top]", (started ? "" : emptyStand) + standingsRows(ranked.slice(0, 8), ranked));
+    fill("[data-standings-top]", (started ? "" : emptyStand) + standingsRows(ranked, ranked));
     fill("[data-standings-all]", (started ? "" : emptyStand) + standingsRows(ranked, ranked));
     fill("[data-duel]", teamResultCard());
     fill("[data-teams]", teamCards(ranked));
