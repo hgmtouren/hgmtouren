@@ -562,3 +562,20 @@ a { color: inherit; }
   background: linear-gradient(0deg, rgba(0,34,16,.75), rgba(0,34,16,0) 60%), url("../img/heros/spelformer.jpg") center 40% / cover no-repeat, var(--forest); }
 .photo-band span { position: absolute; left: 20px; bottom: 16px; right: 20px; color: #fff; font-family: var(--display); font-weight: 700; font-size: clamp(1rem, 2.4vw, 1.3rem); text-shadow: 0 2px 10px rgba(0,0,0,.4); }
 @media (max-width: 520px) { .photo-band { height: 200px; } }
+
+/* ── Mobil: kvadratisk bild överst, text under (ersätter helsidesbakgrunden) ── */
+.hero-photo:not(.page-hero) { --hero-img: url("../img/hero.jpg"); --hero-img-m: url("../img/hero-m.jpg"); --hero-pos-m: 70% center; }
+.hero-galleri { --hero-pos-m: 35% 40%; }
+.hero-mastare { --hero-pos-m: 52% 30%; }
+@media (max-width: 760px) {
+  .hero-photo, .page-hero.hero-photo { background: var(--forest); }
+  .hero-photo::before, .page-hero.hero-photo::before {
+    content: ""; display: block; position: relative; inset: auto; opacity: 1; pointer-events: none;
+    width: 100%; aspect-ratio: 1 / 1; max-height: 100vw;
+    background:
+      linear-gradient(0deg, var(--forest) 0%, rgba(0,61,29,.55) 18%, rgba(0,61,29,0) 45%),
+      var(--hero-img-m, var(--hero-img)) var(--hero-pos-m, var(--hero-pos, center)) / cover no-repeat;
+  }
+  .hero-photo .wrap, .page-hero.hero-photo .wrap { padding-top: 0; margin-top: -64px; padding-bottom: 40px; }
+  .hero-photo h1, .hero-photo .lead { text-shadow: none; }
+}
