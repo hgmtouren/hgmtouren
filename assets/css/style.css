@@ -507,3 +507,24 @@ a { color: inherit; }
 .rs-chip img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; }
 .rs-chip em { font-style: normal; font-weight: 500; color: var(--muted); font-size: .8rem; }
 .rs-none { padding: 6px 12px; color: var(--muted); font-weight: 500; }
+
+/* ── Startsidans bild (soluppgång över dammen, från gamla hgmtouren.se) ── */
+.hero-photo {
+  background:
+    linear-gradient(90deg, rgba(0,34,16,.86) 0%, rgba(0,34,16,.55) 38%, rgba(0,34,16,.08) 72%, rgba(0,34,16,0) 100%),
+    linear-gradient(0deg, rgba(0,34,16,.8) 0%, rgba(0,34,16,0) 38%),
+    url("../img/hero.jpg") center 55% / cover no-repeat, var(--forest);
+}
+.hero-photo::before { display: none; }
+.hero-photo .wrap { padding-top: 110px; padding-bottom: 72px; }
+.hero-photo h1, .hero-photo .lead { text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+.hero-photo .lead { color: rgba(255,255,255,.88); }
+.hero-photo .kpi { background: rgba(0,34,16,.5); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+@media (max-width: 760px) {
+  .hero-photo {
+    background:
+      linear-gradient(0deg, rgba(0,34,16,.94) 0%, rgba(0,34,16,.62) 48%, rgba(0,34,16,.12) 100%),
+      url("../img/hero-m.jpg") center top / cover no-repeat, var(--forest);
+  }
+  .hero-photo .wrap { padding-top: 150px; }
+}
