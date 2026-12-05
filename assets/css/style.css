@@ -579,3 +579,24 @@ a { color: inherit; }
   .hero-photo .wrap, .page-hero.hero-photo .wrap { padding-top: 0; margin-top: -64px; padding-bottom: 40px; }
   .hero-photo h1, .hero-photo .lead { text-shadow: none; }
 }
+/* Mobil, startsidan: säsong, HGM TOUREN och all swingers ligger i bilden */
+@media (max-width: 760px) {
+  .hero-photo:not(.page-hero)::before {
+    background:
+      linear-gradient(0deg, var(--forest) 0%, rgba(0,61,29,.78) 22%, rgba(0,61,29,.25) 48%, rgba(0,61,29,0) 65%),
+      var(--hero-img-m, var(--hero-img)) var(--hero-pos-m, center) / cover no-repeat;
+  }
+  .hero-photo:not(.page-hero) .wrap { margin-top: -178px; }
+  .hero-photo:not(.page-hero) h1, .hero-photo:not(.page-hero) .hero-script { text-shadow: 0 2px 16px rgba(0,0,0,.45); }
+}
+@media (max-width: 760px) { .hero-photo:not(.page-hero) h1 { white-space: nowrap; font-size: min(14vw, 4rem); } }
+/* Mobil, undersidorna: säsongsrad och rubrik ligger i bilden */
+@media (max-width: 760px) {
+  .page-hero.hero-photo::before {
+    background:
+      linear-gradient(0deg, var(--forest) 0%, rgba(0,61,29,.75) 18%, rgba(0,61,29,.2) 40%, rgba(0,61,29,0) 58%),
+      var(--hero-img-m, var(--hero-img)) var(--hero-pos-m, var(--hero-pos, center)) / cover no-repeat;
+  }
+  .page-hero.hero-photo .wrap { margin-top: -128px; }
+  .page-hero.hero-photo h1 { text-shadow: 0 2px 16px rgba(0,0,0,.45); white-space: nowrap; font-size: min(12.5vw, 3.6rem); }
+}
