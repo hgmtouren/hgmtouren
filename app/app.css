@@ -3,7 +3,8 @@
   --line: #dcd8cc; --forest: #003d1d; --forest-2: #005a2b; --accent: #8fd13a; --accent-ink: #13220f;
   --team-g: #2ea866; --team-h: #e0506a;
   --birdie: #2563eb; --eagle: #7c3aed; --bogey: #b45309; --double: #b91c1c;
-  --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
+  --display: "Saira", "Inter", system-ui, sans-serif;
+  --script: "Norican", "Brush Script MT", cursive;
   --body: "Inter", system-ui, -apple-system, sans-serif;
   --safe-b: env(safe-area-inset-bottom, 0px);
 }
