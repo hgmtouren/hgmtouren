@@ -158,6 +158,25 @@ window.HGM = {
     },
       side: {"lilla": {"spikrak": 69, "sillen": 59, "ossa": 96, "eb": 87, "lufsen": 83, "mike": 82, "tamo": 73, "lillegubben": 80, "27an": 67, "elof": 44, "frallan": 68, "kaka": 85, "idioten": 76, "oversten": 89, "svagern": 47}, "putt": {"spikrak": 262, "sillen": 310, "ossa": 250, "eb": 262, "lufsen": 266, "mike": 283, "tamo": 281, "lillegubben": 258, "27an": 273, "elof": 317, "frallan": 293, "kaka": 277, "idioten": 280, "oversten": 248, "svagern": 331}, "nh": {"spikrak": 3, "ossa": 8, "eb": 1, "lufsen": 1, "mike": 1, "tamo": 2, "lillegubben": 1, "27an": 5, "elof": 2, "kaka": 1, "idioten": 3, "oversten": 3}, "ld": {"spikrak": 4, "ossa": 5, "eb": 1, "lufsen": 1, "mike": 1, "tamo": 2, "27an": 1, "kaka": 1}},
       placSum: {"spikrak": 66, "sillen": 79, "ossa": 31, "eb": 58, "lufsen": 58, "mike": 55, "tamo": 69, "lillegubben": 69, "27an": 67, "elof": 104, "frallan": 75, "kaka": 59, "idioten": 68, "oversten": 37, "svagern": 108},
+      /* Slutspelet 2025 på Landskrona GK (från HGM stats new.xlsx). Vinnaren av grundspelet startar på −1.
+         Lika slag delas inte – lägst handicap avgör. Placering 2–3 enligt nyhetssidan (Lufsen tvåa). */
+      final: {
+        oversten: { netto: [75, 78, 72], brutto: [87, 88, 84], putt: 98, lilla: 33, start: -1 },
+        lufsen: { netto: [81, 72, 72], brutto: [87, 77, 78], putt: 89, lilla: 33 },
+        lillegubben: { netto: [77, 75, 73], brutto: [88, 84, 84], putt: 102, lilla: 35 },
+        frallan: { netto: [78, 78, 70], brutto: [93, 91, 85], putt: 102, lilla: 26 },
+        idioten: { netto: [74, 77, 75], brutto: [84, 85, 85], putt: 96, lilla: 34 },
+        mike: { netto: [77, 72, 77], brutto: [86, 79, 85], putt: 98, lilla: 29 },
+        eb: { netto: [73, 78, 78], brutto: [80, 84, 85], putt: 99, lilla: 30 },
+        kaka: { netto: [75, 81, 75], brutto: [82, 86, 82], putt: 105, lilla: 32 },
+        spikrak: { netto: [78, 75, 78], brutto: [84, 80, 84], putt: 88, lilla: 25 },
+        "27an": { netto: [74, 81, 79], brutto: [76, 82, 81], putt: 101, lilla: 31 },
+        ossa: { netto: [76, 79, 82], brutto: [78, 79, 84], putt: 103, lilla: 31 },
+        sillen: { netto: [80, 85, 86], brutto: [94, 97, 100], putt: 100, lilla: 23 }
+      },
+      finalOrder: ["oversten", "lufsen", "lillegubben", "frallan", "idioten", "mike", "eb", "kaka", "spikrak", "27an", "ossa", "sillen"],
+      finalPos: {"oversten": 1, "lufsen": 2, "lillegubben": 3, "frallan": 4, "idioten": 4, "mike": 4, "eb": 7, "kaka": 8, "spikrak": 8, "27an": 10, "ossa": 11, "sillen": 12},
+      finalInfo: { venue: "Landskrona GK", holes: 54 },
       roundWinners: [["sillen", "27an", "oversten"], ["mike", "kaka", "idioten"], ["oversten"], ["ossa"], ["mike", "oversten"], ["tamo"], ["27an"], ["eb"]]
     },
     2024: {
@@ -269,7 +288,7 @@ window.HGM = {
   champions: [
     { year: 2026, photo: "mastare/2026.jpg", player: "oversten", venue: "Araslövs GK", note: "221 slag netto i finalen",
       awards: [["Bästa puttaren", "spikrak"], ["Lilla Rundan", "frallan"]] },
-    { year: 2025, photo: "mastare/2025.jpg", player: "oversten", venue: "Landskrona GK", note: "ett slag före Frallan" },
+    { year: 2025, photo: "mastare/2025.jpg", player: "oversten", venue: "Landskrona GK", note: "224 slag netto, ett slag före Lufsen" },
     { year: 2024, photo: "mastare/2024.jpg", player: "spikrak", venue: "Landskrona GK" },
     { year: 2023, photo: "mastare/2023.jpg", player: "oversten", venue: "Torrevieja", note: "ett slag före Spikrak" },
     { year: 2022, photo: "mastare/2022.jpg", player: "kaka", venue: "Torrevieja", note: "avgjort på sista hålet" },
@@ -298,7 +317,7 @@ window.HGM = {
     { year: 2024, title: "Spikrak segrar i Landskrona", img: "galleri/tidigare-17.jpg", final: "Landskrona GK", champion: "spikrak", grund: "spikrak",
       text: "Efter två år av finalspel i Spanien testade touren Landskrona Golfklubb, en mycket utmanande bana med tuffa greener och svårbemästrad vind. Efter andraplatsen 2023 och seger i grundspelet kom Hasse Spikrak till Landskrona med gott självförtroende. En stabil start gav stor ledning inför sista rundan, som nästan blåste bort, men Spikrak säkrade sin första HGM-seger. Han blev därmed bara den fjärde vinnaren av HGM Touren." },
     { year: 2025, title: "Översten blir tourens gigant", img: "galleri/tidigare-18.jpg", final: "Landskrona GK", champion: "oversten", grund: "oversten",
-      text: "Många tyckte att Landskrona var tufft 2024 och ville ha revansch, så tävlingsledaren EB förlade finalspelet där igen. Översten vann grundspelet för fjärde gången och tog med sig ett slags fördel in i finalen. Det visade sig vara helt avgörande: efter sista putten på det 54:e hålet vann han ett slag före Frallan. Därmed hade Översten vunnit fyra av fem grundomgångar och två mästartitlar, och han var den alla ville slå när 2026 drog igång." },
+      text: "Många tyckte att Landskrona var tufft 2024 och ville ha revansch, så tävlingsledaren EB förlade finalspelet där igen. Översten vann grundspelet för fjärde gången och tog med sig ett slags fördel in i finalen. Det visade sig vara helt avgörande: efter sista putten på det 54:e hålet vann han på 224 slag netto, ett slag före Lufsen och Lillegubben. Därmed hade Översten vunnit fyra av fem grundomgångar och två mästartitlar, och han var den alla ville slå när 2026 drog igång." },
     { year: 2026, title: "Duellen och tredje titeln", img: "galleri/2026-01.jpg", final: "Araslövs GK", champion: "oversten", grund: "lufsen",
       text: "Fjorton spelare, två lag och åtta grundomgångar som blev en duell mellan Lufsen och Frallan. Lufsen tog fyra delsegrar och vann grundspelet med 1 180 poäng, Frallan tog tre och slutade på 1 065. Översten tog sin åttonde delseger genom tiderna på Vinbergs GK, med ett birdieslag från 171 meter på hål 16, och blev ensam rekordinnehavare. Lag G vann lagtävlingen i grundspelet med 431 mot 354. I slutspelet på Araslöv 11–13 september vann Översten på 221 slag netto före EB och Frallan och blev först med tre mästartitlar. Spikrak blev bästa puttare, Frallan vann Lilla Rundan och Lag G vann alla tre lagfinalerna." }
   ],

@@ -195,9 +195,10 @@
     const names = ids => ids.map(id => esc(H.byId(id).nick)).join(" & ");
     const award = (label, ids, val) => `<div class="card rec"><small>${label}</small><b>${val}</b>
       <div class="who">${ids.map(id => `<img src="${img(H.byId(id))}" alt="">`).join("")}${names(ids)}</div></div>`;
+    const fpos = (id, i) => (S.finalPos && S.finalPos[id]) || i + 1;
     const rows = order.map((id, i) => { const f = F[id], p = H.byId(id);
       const hl = (cond) => cond ? ' class="best"' : "";
-      return `<tr data-profile="${id}" tabindex="0" role="button" style="cursor:pointer"><td class="fpos">${i + 1}</td>
+      return `<tr data-profile="${id}" tabindex="0" role="button" style="cursor:pointer"><td class="fpos">${fpos(id, i)}</td>
         <td class="fname"><img src="${img(p)}" alt="">${esc(p.nick)}</td>
         ${f.netto.map(n => `<td>${n}</td>`).join("")}<td>${f.start ? "−1" : ""}</td>
         <td class="ftot${i === 0 ? " best" : ""}">${tot(id)}</td>
@@ -370,7 +371,7 @@
     const S = H.S(y);
     if (S.final && S.final[id]) {
       const order = S.finalOrder || Object.keys(S.final), f = S.final[id];
-      return { pos: order.indexOf(id) + 1, text: `${f.netto.reduce((a, b) => a + b, 0) + (f.start || 0)} netto` };
+      return { pos: (S.finalPos && S.finalPos[id]) || order.indexOf(id) + 1, text: `${f.netto.reduce((a, b) => a + b, 0) + (f.start || 0)} netto` };
     }
     const c = H.champions.find(x => x.year === y);
     return c && c.player === id ? { pos: 1, text: "mästare" } : null;
